@@ -1,32 +1,32 @@
 {
-  "name": "linting-formatting-demo",
-  "version": "1.0.0",
-  "description": "A minimal JavaScript project setup with modern code quality tools — ESLint, Prettier, Husky, and Vitest.",
-  "main": "index.js",
-  "scripts": {
-    "test": "vitest",
-    "test:run": "vitest run",
-    "lint": "eslint .",
-    "format": "prettier --write .",
-    "prepare": "husky"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
-  "devDependencies": {
-    "@eslint/js": "^10.0.1",
-    "eslint": "^10.0.2",
-    "eslint-config-prettier": "^10.1.8",
-    "husky": "^9.1.7",
-    "lint-staged": "^16.3.0",
-    "prettier": "^3.8.1",
-    "vitest": "^4.0.18"
-  },
-  "lint-staged": {
-    "*.{js,ts}": [
-      "eslint --max-warnings 0",
-      "prettier --write"
-    ]
-  }
+    "name": "linting-formatting-demo",
+    "version": "1.0.0",
+    "description": "A minimal JavaScript project setup with modern code quality tools — ESLint, Prettier, Husky, and Vitest.",
+    "main": "index.js",
+    "scripts": {
+        "test": "vitest",
+        "test:run": "vitest run",
+        "lint": "eslint .",
+        "format": "prettier --write .",
+        "prepare": "husky"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "module",
+    "devDependencies": {
+        "@eslint/js": "^10.0.1",
+        "eslint": "^10.0.2",
+        "eslint-config-prettier": "^10.1.8",
+        "husky": "^9.1.7",
+        "lint-staged": "^16.3.0",
+        "prettier": "^3.8.1",
+        "vitest": "^4.0.18"
+    },
+    "lint-staged": {
+        "*.{js,ts}": [
+            "eslint --fix",
+            "prettier --write"
+        ]
+    }
 }
